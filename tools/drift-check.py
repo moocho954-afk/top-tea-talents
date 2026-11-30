@@ -218,11 +218,11 @@ def main():
                              "(sign-ups do not survive a restart yet)")
             counts = health.get("counts", {})
             # Expected count is the live count as of the last verified run
-            # (2026-11-29 19:57 EST: 445 after sweep run 33 found 1 new
-            # listing, total_first_seen 11 -> 12). The sweep adds listings,
+            # (2026-11-30 08:16 EST: 446 after sweep run 36 found 1 new
+            # listing, total_first_seen 12 -> 13). The sweep adds listings,
             # so this number grows over time — bump it when a new listing
             # lands.
-            if counts.get("opportunities") != 445:
+            if counts.get("opportunities") != 446:
                 drift.append(f"BACKEND: opportunity count is "
                              f"{counts.get('opportunities')}, expected 445")
         else:
