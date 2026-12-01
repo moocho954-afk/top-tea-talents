@@ -1,7 +1,7 @@
 {
- "generated_at_et": "2026-12-01T11:57:11-05:00",
+ "generated_at_et": "2026-12-01T15:57:24-05:00",
  "days_of_data": 6,
- "sweep_runs": 43,
+ "sweep_runs": 44,
  "total_first_seen": 14,
  "sources": {
   "allcasting": {
@@ -39,5 +39,5 @@
   "16:00",
   "20:00"
  ],
- "recommendation": "Only 6 day(s) of sweep data — too thin to move slots. Keep the initial schedule 08:00, 12:00, 16:00, 20:00 ET; re-run this rollup after 7 days. Floor: 2/day."
+ "recommendation": "Only 6 day(s) of sweep data \u2014 too thin to move slots. Keep the initial schedule 08:00, 12:00, 16:00, 20:00 ET; re-run this rollup after 7 days. Floor: 2/day."
 }
