@@ -219,12 +219,14 @@ def main():
             counts = health.get("counts", {})
             # Expected count is the live count as of the last verified run
             # (2026-11-30 08:16 EST: 446 after sweep run 36 found 1 new
-            # listing, total_first_seen 12 -> 13). The sweep adds listings,
-            # so this number grows over time — bump it when a new listing
+            # listing, total_first_seen 12 -> 13; 2026-12-01 19:57 EST: 447
+# after sweep run 45 found 1 new castingandacting listing,
+# total_first_seen 14 -> 15). The sweep adds listings,
+          # so this number grows over time — bump it when a new listing
             # lands.
-            if counts.get("opportunities") != 446:
+            if counts.get("opportunities") != 447:
                 drift.append(f"BACKEND: opportunity count is "
-                             f"{counts.get('opportunities')}, expected 445")
+                             f"{counts.get('opportunities')}, expected 447")
         else:
             unknown.append(f"Backend /health returned HTTP {status}")
             checks["backend"] = {"http": status}
