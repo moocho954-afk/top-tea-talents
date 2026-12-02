@@ -223,12 +223,13 @@ def main():
             # after sweep run 45 found 1 new castingandacting listing,
             # total_first_seen 14 -> 15; 2026-12-02 04:56Z: 448 after sweep
             # run 46 found 1 new castingandacting listing
-            # castingandacting:1145, total_first_seen 15 -> 16). The sweep
-            # adds listings, so this number grows over time — bump it when a
-            # new listing lands.
-            if counts.get("opportunities") != 448:
+            # castingandacting:1145, total_first_seen 15 -> 16; 2026-12-02
+            # 04:16 EST: 449 after sweep run 47, total_first_seen 16 -> 17).
+          # The sweep adds listings, so this number grows over time — bump
+            # it when a new listing lands.
+            if counts.get("opportunities") != 449:
                 drift.append(f"BACKEND: opportunity count is "
-                             f"{counts.get('opportunities')}, expected 447")
+                             f"{counts.get('opportunities')}, expected 449")
         else:
             unknown.append(f"Backend /health returned HTTP {status}")
             checks["backend"] = {"http": status}
