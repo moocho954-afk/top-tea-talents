@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-01T23:57:01-05:00",
- "days_of_data": 6,
- "sweep_runs": 46,
- "total_first_seen": 16,
+ "generated_at_et": "2026-12-02T03:57:06-05:00",
+ "days_of_data": 7,
+ "sweep_runs": 47,
+ "total_first_seen": 17,
  "sources": {
   "allcasting": {
    "total_first_seen": 3,
@@ -18,8 +18,9 @@
    ]
   },
   "castingandacting": {
-   "total_first_seen": 13,
+   "total_first_seen": 14,
    "by_hour_et": {
+    "3": 1,
     "7": 5,
     "11": 2,
     "15": 2,
@@ -34,10 +35,10 @@
   }
  },
  "recommended_slots_et": [
-  "08:00",
-  "12:00",
-  "16:00",
-  "20:00"
+  "03:00",
+  "07:00",
+  "10:00",
+  "11:00"
  ],
- "recommendation": "Only 6 day(s) of sweep data \u2014 too thin to move slots. Keep the initial schedule 08:00, 12:00, 16:00, 20:00 ET; re-run this rollup after 7 days. Floor: 2/day."
+ "recommendation": "Observed peaks over 7 days: move sweep slots to 03:00, 07:00, 10:00, 11:00 ET."
 }
