@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-01T19:57:28-05:00",
+ "generated_at_et": "2026-12-01T23:57:01-05:00",
  "days_of_data": 6,
- "sweep_runs": 45,
- "total_first_seen": 15,
+ "sweep_runs": 46,
+ "total_first_seen": 16,
  "sources": {
   "allcasting": {
    "total_first_seen": 3,
@@ -18,13 +18,13 @@
    ]
   },
   "castingandacting": {
-   "total_first_seen": 12,
+   "total_first_seen": 13,
    "by_hour_et": {
     "7": 5,
     "11": 2,
     "15": 2,
     "19": 2,
-    "23": 1
+    "23": 2
    },
    "peak_hours_et": [
     7,
