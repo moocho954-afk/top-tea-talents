@@ -1,19 +1,19 @@
 {
- "generated_at_et": "2026-12-02T15:57:04-05:00",
+ "generated_at_et": "2026-12-02T19:57:04-05:00",
  "days_of_data": 7,
- "sweep_runs": 50,
- "total_first_seen": 17,
+ "sweep_runs": 51,
+ "total_first_seen": 18,
  "sources": {
   "allcasting": {
-   "total_first_seen": 3,
+   "total_first_seen": 4,
    "by_hour_et": {
     "3": 1,
     "10": 1,
-    "19": 1
+    "19": 2
    },
    "peak_hours_et": [
-    10,
     19,
+    10,
     3
    ]
   },
