@@ -237,7 +237,7 @@ def main():
             # it when a new listing lands.
             if counts.get("opportunities") != 454:
                 drift.append(f"BACKEND: opportunity count is "
-                             f"{counts.get('opportunities')}, expected 453")
+                             f"{counts.get('opportunities')}, expected 454")
         else:
             unknown.append(f"Backend /health returned HTTP {status}")
             checks["backend"] = {"http": status}
