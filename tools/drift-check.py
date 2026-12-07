@@ -230,10 +230,12 @@ def main():
             # 19:57 EST: 452 after sweep run 56 found 2 new allcasting
             # listings, total_first_seen 18 -> 20; 2026-12-06 23:57 EST:
             # 453 after sweep run 57 found 1 new allcasting listing,
-            # total_first_seen 20 -> 21).
+            # total_first_seen 20 -> 21; 2026-12-07 07:57 EST:
+            # 454 after sweep run 59 found 1 new allcasting listing,
+            # total_first_seen 21 -> 22).
           # The sweep adds listings, so this number grows over time — bump
             # it when a new listing lands.
-            if counts.get("opportunities") != 453:
+            if counts.get("opportunities") != 454:
                 drift.append(f"BACKEND: opportunity count is "
                              f"{counts.get('opportunities')}, expected 453")
         else:
