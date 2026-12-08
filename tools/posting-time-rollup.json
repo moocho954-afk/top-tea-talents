@@ -1,22 +1,22 @@
 {
- "generated_at_et": "2026-12-07T19:57:19-05:00",
+ "generated_at_et": "2026-12-07T23:56:46-05:00",
  "days_of_data": 9,
- "sweep_runs": 62,
- "total_first_seen": 22,
+ "sweep_runs": 63,
+ "total_first_seen": 23,
  "sources": {
   "allcasting": {
-   "total_first_seen": 8,
+   "total_first_seen": 9,
    "by_hour_et": {
     "3": 1,
     "7": 1,
     "10": 1,
     "19": 4,
-    "23": 1
+    "23": 2
    },
    "peak_hours_et": [
     19,
-    10,
-    3
+    23,
+    10
    ]
   },
   "castingandacting": {
@@ -37,10 +37,10 @@
   }
  },
  "recommended_slots_et": [
-  "03:00",
   "07:00",
   "10:00",
-  "11:00"
+  "11:00",
+  "15:00"
  ],
- "recommendation": "Observed peaks over 9 days: move sweep slots to 03:00, 07:00, 10:00, 11:00 ET."
+ "recommendation": "Observed peaks over 9 days: move sweep slots to 07:00, 10:00, 11:00, 15:00 ET."
 }
