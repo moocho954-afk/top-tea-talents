@@ -1,46 +1,46 @@
 {
-  "generated_at_et": "2026-12-08T03:56:56-05:00",
-  "days_of_data": 9,
-  "sweep_runs": 64,
-  "total_first_seen": 23,
-  "sources": {
-    "allcasting": {
-      "total_first_seen": 9,
-      "by_hour_et": {
-        "3": 1,
-        "7": 1,
-        "10": 1,
-        "19": 4,
-        "23": 2
-      },
-      "peak_hours_et": [
-        19,
-        23,
-        10
-      ]
-    },
-    "castingandacting": {
-      "total_first_seen": 14,
-      "by_hour_et": {
-        "3": 1,
-        "7": 5,
-        "11": 2,
-        "15": 2,
-        "19": 2,
-        "23": 2
-      },
-      "peak_hours_et": [
-        7,
-        15,
-        11
-      ]
-    }
+ "generated_at_et": "2026-12-08T03:56:56-05:00",
+ "days_of_data": 9,
+ "sweep_runs": 64,
+ "total_first_seen": 23,
+ "sources": {
+  "allcasting": {
+   "total_first_seen": 9,
+   "by_hour_et": {
+    "3": 1,
+    "7": 1,
+    "10": 1,
+    "19": 4,
+    "23": 2
+   },
+   "peak_hours_et": [
+    19,
+    23,
+    10
+   ]
   },
-  "recommended_slots_et": [
-    "07:00",
-    "10:00",
-    "11:00",
-    "15:00"
-  ],
-  "recommendation": "Observed peaks over 9 days: move sweep slots to 07:00, 10:00, 11:00, 15:00 ET."
+  "castingandacting": {
+   "total_first_seen": 14,
+   "by_hour_et": {
+    "3": 1,
+    "7": 5,
+    "11": 2,
+    "15": 2,
+    "19": 2,
+    "23": 2
+   },
+   "peak_hours_et": [
+    7,
+    15,
+    11
+   ]
+  }
+ },
+ "recommended_slots_et": [
+  "07:00",
+  "10:00",
+  "11:00",
+  "15:00"
+ ],
+ "recommendation": "Observed peaks over 9 days: move sweep slots to 07:00, 10:00, 11:00, 15:00 ET."
 }
